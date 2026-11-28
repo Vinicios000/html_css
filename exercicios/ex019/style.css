@@ -2,6 +2,7 @@
 /*
 em HTML é id em CSS é # (só pode um elemento por documento HTML)
 em HTML é class em CSS é . (pode vários elementos dentro do mesmo documento)
+id é único, classe pode ter multiplos
 */
 
 body{

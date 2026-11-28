@@ -3,17 +3,101 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
     <title>Grouping Tags</title>
+
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: dimgray;
+        }
+        header{
+            background-color: white;
+            padding: 10px;
+            margin: 10px;
+        }
+        nav{
+            background-color: rgb(132, 128, 128);
+            padding: 3px;
+            box-shadow: 1px 1px 1px 1px rgba(0, 0, 0, 0.653)
+        }
+
+        nav > a{
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            margin-right: 30px;
+            
+        }
+
+        nav > a:hover{
+            text-decoration: underline;
+        }
+
+        main{
+            background-color: white;
+            padding: 10px;
+            margin: 10px;
+            border-radius: 5px;
+            box-shadow: 4px 4px 4px 4px rgba(0, 0, 0, 0.196);
+        }
+        article{
+            background-color: lightgray;
+            padding: 5px;
+
+        }
+
+        article > aside {
+            background-color: rgb(70, 66, 66);
+        }
+        footer{
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 4px;
+            margin: 0px;
+        }
+        footer > p{
+            margin: 0px;
+        }
+    </style>
+
 </head>
 <body>
     <header>
-        
+        <h1>Meu site</h1>
+        <nav>
+            <a href="">link</a>
+            <a href="">link</a>
+            <a href="">link</a>
+            <a href="">link</a>
+            <a href="">link</a>
+        </nav>
     </header>
-    <main>
 
+    <main>
+        <section id="assunto">
+            <p>Esportes política e Tecnologia</p>
+        </section>
+
+
+        <section id="noticia">
+            <article>
+                <h2>Noticias nacionais</h2>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Temporibus cumque, fuga fugiat sunt odit quae necessitatibus est ipsa sit deleniti consequuntur possimus, quis, voluptatum officia nisi quas reiciendis molestias nesciunt.</p>
+                <aside>
+                    <p>Artigo escrito por José da Silva</p>
+                </aside>
+            </article>
+
+            <article>
+
+            </article>
+        </section>
     </main>
+
     <footer>
-        
+        <p>Desenvolvido por curso em vídeo</p>
     </footer>
 </body>
 </html>

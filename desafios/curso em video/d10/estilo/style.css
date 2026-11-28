@@ -17,7 +17,7 @@
    --cor4: #1a5c37;
    --cor5: #063d1e;
 
-   --fonte-padrao/*do propeio progrma*/: arial, verdana, helvetica, sans-serif;
+   --fonte-padrao/*do proprio progrma*/: arial, verdana, helvetica, sans-serif;
    --fonte-destaque/*google*/: 'Bebas Neue', sans-serif;
    --font-android/* baixada*/: 'android', sans-serif;
     
@@ -76,7 +76,7 @@ nav {
     padding: 10px;
     box-shadow: 0px 7px 7px rgba(0, 0, 0, 0.362);
     ;
-    font-weight: bold;
+    
     font-size: 1em;
     
 }
@@ -85,6 +85,7 @@ nav a {
     padding: 10px;
     text-decoration: none;
     border-radius: 5px;
+    font-weight: bold;
 
 }
 
@@ -118,7 +119,7 @@ main h2 {
     color: var(--cor4);
     font-family: var(--font-android);
     font-size: 1.3em;
-    background-image: linear-gradient(to right, var(--cor0), white);/* degrade*/
+    background-image: linear-gradient(to right, var(--cor0), transparent);/* degrade*/
     text-indent: 10px;
     font-weight: normal;
 
@@ -127,7 +128,7 @@ main h2 {
 main p {
     margin: 15px 0px ;
     text-align: justify;
-    text-indent: 30px /* aquele espaço do par.*/;
+    text-indent: 30px /* aquele espaço do paragrafo.*/;
     line-height: 2em; /* deixa um espaço entre as linha do paragrafo*/
     font-size: 1em;
 }
@@ -176,7 +177,7 @@ aside > h3{
     color: white;
     background-color: var(--cor3);
     padding: 10px;
-    margin: -20px -20px 0px -20px; /*aq colocou valores negativos para que ambas as caixar parececem ser um único bloco, h3 ficou com cima(mas dentro) de aside */
+    margin: -20px -20px 0px -20px; /*aq colocou valores negativos para que ambas as caixar pareçam ser um único bloco, h3 ficou com cima(mas dentro) de aside */
     border-radius: 20px 20px 0px 0px;
    
 }
@@ -189,7 +190,6 @@ aside > ul{
 
 div.video{
     background-color: var(--cor5);
-    margin-bottom: 30px;
     margin: 0px -30px 30px -30px;
     box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.408);
     padding: 20px;
